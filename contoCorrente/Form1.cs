@@ -17,27 +17,35 @@ namespace contoCorrente
             InitializeComponent();
         }
         string[] nome = new string[] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-        int[] numero = new int[] { 11264, 99780, 00322, 03419, 34562, 09887, 02341 };
+        string[] numero = new string[] { "11264", "99780", "00322", "03419", "34562", "09887", "02341" };
         int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
         bool trovato = false;
         private void btn_1_Click(object sender, EventArgs e)
         {
-            int s = Convert.ToInt32(txt_1.Text);
             
-            for (int i= 0; i < 7; i++)
+            if (String.IsNullOrEmpty(txt_1.Text))
             {
-                if (s == numero[i])
-                {
-                    lbl_3.Text = nome[i];
-                    lbl_4.Text = Convert.ToString(saldo[i]);
-                    trovato = true;
-                }
-               if(trovato == false)
-                {
-                    lbl_3.Text = "Non trovato";
-                    lbl_4.Text = "Non trovato";
-                }
+                lbl_3.Text = "Non trovato";
+                lbl_4.Text = "Non trovato";
+            }
+            else
+            {
+                string s = Convert.ToString(txt_1.Text);
 
+                for (int i = 0; i < 7; i++)
+                {
+                    if (s == numero[i])
+                    {
+                        lbl_3.Text = nome[i];
+                        lbl_4.Text = Convert.ToString(saldo[i]);
+                        trovato = true;
+                    }
+                    if (trovato == false)
+                    {
+                        lbl_3.Text = "Non trovato";
+                        lbl_4.Text = "Non trovato";
+                    }
+                }
             }
         }
 
@@ -58,7 +66,6 @@ namespace contoCorrente
                     lbl_6.Text = "Non trovato";
                     lbl_5.Text = "Non trovato";
                 }
-
             }
         }
 
@@ -118,7 +125,9 @@ namespace contoCorrente
     }
 }
 
+   
+        
+   
 
-
-
-
+   
+        
