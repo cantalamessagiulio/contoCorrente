@@ -18,7 +18,7 @@ namespace contoCorrente
         }
         string[] nome = new string[] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
         int[] numero = new int[] { 11264, 99780, 00322, 03419, 34562, 09887, 02341 };
-        int[] saldo = new int[] { 11524, -2345, 3451, 127, 45673, -13, 3452 };
+        int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
         bool trovato = false;
         private void btn_1_Click(object sender, EventArgs e)
         {
@@ -105,5 +105,20 @@ namespace contoCorrente
             media = saldoTot / 7;
             lbl_10.Text = Convert.ToString(media);
         }
+
+        private void btn_6_Click(object sender, EventArgs e)
+        {
+            for (int i = 0; i < 7; i++)
+            {
+                lst_nome.Items.Add(nome[i]);
+                lst_numero.Items.Add(numero[i]);
+                lst_saldo.Items.Add(saldo[i]);
+            }
+        }
     }
 }
+
+
+
+
+
