@@ -128,7 +128,7 @@ namespace contoCorrente
 
         private void btn_cambia2_Click(object sender, EventArgs e)
         {
-            if(String.IsNullOrEmpty(txt_posizione2.Text))
+            if(String.IsNullOrEmpty(txt_posizione2.Text) || String.IsNullOrEmpty(txt_numero.Text))
             {
             MessageBox.Show("Inserire entrambi i valori");
             }
@@ -139,12 +139,11 @@ namespace contoCorrente
                 numero[i] = numeroNew;
             }
                
-                
         }
 
         private void btn_cambia3_Click(object sender, EventArgs e)
         {
-            if (String.IsNullOrEmpty(txt_posizione3.Text))
+            if (String.IsNullOrEmpty(txt_posizione3.Text) || String.IsNullOrEmpty(txt_saldo.Text))
             {
                 MessageBox.Show("Inserire entrambi i valori");
             }
@@ -159,7 +158,7 @@ namespace contoCorrente
 
         private void btn_cambia1_Click(object sender, EventArgs e)
         {
-            if (String.IsNullOrEmpty(txt_posizione1.Text))
+            if (String.IsNullOrEmpty(txt_posizione1.Text) || String.IsNullOrEmpty(txt_nome.Text))
             {
                 MessageBox.Show("Inserire entrambi i valori");
             }
@@ -169,8 +168,13 @@ namespace contoCorrente
                 string nomeNew = txt_nome.Text;
                 nome[i] = nomeNew;
             }
+
         }
 
+        private void btn_crescente_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
