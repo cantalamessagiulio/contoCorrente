@@ -115,6 +115,9 @@ namespace contoCorrente
 
         private void btn_6_Click(object sender, EventArgs e)
         {
+            lst_nome.Items.Clear();
+            lst_numero.Items.Clear();
+            lst_saldo.Items.Clear();
             for (int i = 0; i < 7; i++)
             {
                 lst_nome.Items.Add(nome[i]);
@@ -122,6 +125,52 @@ namespace contoCorrente
                 lst_saldo.Items.Add(saldo[i]);
             }
         }
+
+        private void btn_cambia2_Click(object sender, EventArgs e)
+        {
+            if(String.IsNullOrEmpty(txt_posizione2.Text))
+            {
+            MessageBox.Show("Inserire entrambi i valori");
+            }
+            else
+            {
+                int i = Convert.ToInt32(txt_posizione2.Text);
+                string numeroNew = txt_numero.Text;
+                numero[i] = numeroNew;
+            }
+               
+                
+        }
+
+        private void btn_cambia3_Click(object sender, EventArgs e)
+        {
+            if (String.IsNullOrEmpty(txt_posizione3.Text))
+            {
+                MessageBox.Show("Inserire entrambi i valori");
+            }
+            else
+            {
+                int i = Convert.ToInt32(txt_posizione3.Text);
+                int saldoNew = Convert.ToInt32(txt_saldo.Text);
+                saldo[i] = saldoNew;
+            }
+                
+        }
+
+        private void btn_cambia1_Click(object sender, EventArgs e)
+        {
+            if (String.IsNullOrEmpty(txt_posizione1.Text))
+            {
+                MessageBox.Show("Inserire entrambi i valori");
+            }
+            else
+            {
+                int i = Convert.ToInt32(txt_posizione1.Text);
+                string nomeNew = txt_nome.Text;
+                nome[i] = nomeNew;
+            }
+        }
+
     }
 }
 

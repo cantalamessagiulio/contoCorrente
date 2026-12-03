@@ -46,10 +46,24 @@
             this.btn_4 = new System.Windows.Forms.Button();
             this.lbl_8 = new System.Windows.Forms.Label();
             this.btn_5 = new System.Windows.Forms.Button();
-            this.lbl_9 = new System.Windows.Forms.Label();
             this.lbl_10 = new System.Windows.Forms.Label();
             this.btn_6 = new System.Windows.Forms.Button();
             this.lbl_11 = new System.Windows.Forms.Label();
+            this.txt_posizione1 = new System.Windows.Forms.TextBox();
+            this.btn_cambia1 = new System.Windows.Forms.Button();
+            this.txt_nome = new System.Windows.Forms.TextBox();
+            this.txt_numero = new System.Windows.Forms.TextBox();
+            this.btn_cambia2 = new System.Windows.Forms.Button();
+            this.txt_posizione2 = new System.Windows.Forms.TextBox();
+            this.txt_saldo = new System.Windows.Forms.TextBox();
+            this.btn_cambia3 = new System.Windows.Forms.Button();
+            this.txt_posizione3 = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lbl_5
@@ -155,7 +169,7 @@
             this.lst_saldo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
             this.lst_saldo.FormattingEnabled = true;
             this.lst_saldo.ItemHeight = 16;
-            this.lst_saldo.Location = new System.Drawing.Point(478, 76);
+            this.lst_saldo.Location = new System.Drawing.Point(457, 32);
             this.lst_saldo.Name = "lst_saldo";
             this.lst_saldo.Size = new System.Drawing.Size(120, 132);
             this.lst_saldo.TabIndex = 18;
@@ -166,7 +180,7 @@
             this.lst_numero.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
             this.lst_numero.FormattingEnabled = true;
             this.lst_numero.ItemHeight = 16;
-            this.lst_numero.Location = new System.Drawing.Point(259, 76);
+            this.lst_numero.Location = new System.Drawing.Point(259, 32);
             this.lst_numero.Name = "lst_numero";
             this.lst_numero.Size = new System.Drawing.Size(120, 132);
             this.lst_numero.TabIndex = 17;
@@ -177,7 +191,7 @@
             this.lst_nome.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
             this.lst_nome.FormattingEnabled = true;
             this.lst_nome.ItemHeight = 16;
-            this.lst_nome.Location = new System.Drawing.Point(44, 76);
+            this.lst_nome.Location = new System.Drawing.Point(24, 32);
             this.lst_nome.Name = "lst_nome";
             this.lst_nome.Size = new System.Drawing.Size(120, 132);
             this.lst_nome.TabIndex = 16;
@@ -251,22 +265,12 @@
             this.btn_5.UseVisualStyleBackColor = true;
             this.btn_5.Click += new System.EventHandler(this.btn_5_Click);
             // 
-            // lbl_9
-            // 
-            this.lbl_9.AutoSize = true;
-            this.lbl_9.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_9.Location = new System.Drawing.Point(476, 423);
-            this.lbl_9.Name = "lbl_9";
-            this.lbl_9.Size = new System.Drawing.Size(0, 16);
-            this.lbl_9.TabIndex = 33;
-            // 
             // lbl_10
             // 
             this.lbl_10.AutoSize = true;
             this.lbl_10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_10.Location = new System.Drawing.Point(479, 421);
+            this.lbl_10.Location = new System.Drawing.Point(475, 421);
             this.lbl_10.Name = "lbl_10";
             this.lbl_10.Size = new System.Drawing.Size(45, 16);
             this.lbl_10.TabIndex = 34;
@@ -276,9 +280,9 @@
             // 
             this.btn_6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.btn_6.Location = new System.Drawing.Point(522, 246);
+            this.btn_6.Location = new System.Drawing.Point(583, 74);
             this.btn_6.Name = "btn_6";
-            this.btn_6.Size = new System.Drawing.Size(75, 23);
+            this.btn_6.Size = new System.Drawing.Size(59, 44);
             this.btn_6.TabIndex = 35;
             this.btn_6.Text = "mostra";
             this.btn_6.UseVisualStyleBackColor = true;
@@ -289,22 +293,174 @@
             this.lbl_11.AutoSize = true;
             this.lbl_11.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_11.Location = new System.Drawing.Point(236, 28);
+            this.lbl_11.Location = new System.Drawing.Point(236, -1);
             this.lbl_11.Name = "lbl_11";
             this.lbl_11.Size = new System.Drawing.Size(186, 26);
             this.lbl_11.TabIndex = 36;
             this.lbl_11.Text = "CONTI CORRENTE";
+            // 
+            // txt_posizione1
+            // 
+            this.txt_posizione1.Location = new System.Drawing.Point(74, 210);
+            this.txt_posizione1.Name = "txt_posizione1";
+            this.txt_posizione1.Size = new System.Drawing.Size(70, 20);
+            this.txt_posizione1.TabIndex = 37;
+            // 
+            // btn_cambia1
+            // 
+            this.btn_cambia1.Location = new System.Drawing.Point(47, 170);
+            this.btn_cambia1.Name = "btn_cambia1";
+            this.btn_cambia1.Size = new System.Drawing.Size(75, 23);
+            this.btn_cambia1.TabIndex = 38;
+            this.btn_cambia1.Text = "cambia";
+            this.btn_cambia1.UseVisualStyleBackColor = true;
+            this.btn_cambia1.Click += new System.EventHandler(this.btn_cambia1_Click);
+            // 
+            // txt_nome
+            // 
+            this.txt_nome.Location = new System.Drawing.Point(74, 239);
+            this.txt_nome.Name = "txt_nome";
+            this.txt_nome.Size = new System.Drawing.Size(70, 20);
+            this.txt_nome.TabIndex = 39;
+            // 
+            // txt_numero
+            // 
+            this.txt_numero.Location = new System.Drawing.Point(309, 238);
+            this.txt_numero.Name = "txt_numero";
+            this.txt_numero.Size = new System.Drawing.Size(70, 20);
+            this.txt_numero.TabIndex = 42;
+            // 
+            // btn_cambia2
+            // 
+            this.btn_cambia2.Location = new System.Drawing.Point(288, 170);
+            this.btn_cambia2.Name = "btn_cambia2";
+            this.btn_cambia2.Size = new System.Drawing.Size(75, 23);
+            this.btn_cambia2.TabIndex = 41;
+            this.btn_cambia2.Text = "cambia";
+            this.btn_cambia2.UseVisualStyleBackColor = true;
+            this.btn_cambia2.Click += new System.EventHandler(this.btn_cambia2_Click);
+            // 
+            // txt_posizione2
+            // 
+            this.txt_posizione2.Location = new System.Drawing.Point(309, 211);
+            this.txt_posizione2.Name = "txt_posizione2";
+            this.txt_posizione2.Size = new System.Drawing.Size(70, 20);
+            this.txt_posizione2.TabIndex = 40;
+            // 
+            // txt_saldo
+            // 
+            this.txt_saldo.Location = new System.Drawing.Point(507, 234);
+            this.txt_saldo.Name = "txt_saldo";
+            this.txt_saldo.Size = new System.Drawing.Size(70, 20);
+            this.txt_saldo.TabIndex = 45;
+            // 
+            // btn_cambia3
+            // 
+            this.btn_cambia3.Location = new System.Drawing.Point(478, 170);
+            this.btn_cambia3.Name = "btn_cambia3";
+            this.btn_cambia3.Size = new System.Drawing.Size(75, 23);
+            this.btn_cambia3.TabIndex = 44;
+            this.btn_cambia3.Text = "cambia";
+            this.btn_cambia3.UseVisualStyleBackColor = true;
+            this.btn_cambia3.Click += new System.EventHandler(this.btn_cambia3_Click);
+            // 
+            // txt_posizione3
+            // 
+            this.txt_posizione3.Location = new System.Drawing.Point(507, 207);
+            this.txt_posizione3.Name = "txt_posizione3";
+            this.txt_posizione3.Size = new System.Drawing.Size(70, 20);
+            this.txt_posizione3.TabIndex = 43;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.label1.Location = new System.Drawing.Point(3, 240);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(41, 16);
+            this.label1.TabIndex = 47;
+            this.label1.Text = "nome";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.label2.Location = new System.Drawing.Point(3, 211);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(65, 16);
+            this.label2.TabIndex = 46;
+            this.label2.Text = "posizione";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.label3.Location = new System.Drawing.Point(238, 240);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(52, 16);
+            this.label3.TabIndex = 49;
+            this.label3.Text = "numero";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.label4.Location = new System.Drawing.Point(238, 211);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(65, 16);
+            this.label4.TabIndex = 48;
+            this.label4.Text = "posizione";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.label5.Location = new System.Drawing.Point(436, 237);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(41, 16);
+            this.label5.TabIndex = 51;
+            this.label5.Text = "saldo";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.label6.Location = new System.Drawing.Point(436, 208);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(65, 16);
+            this.label6.TabIndex = 50;
+            this.label6.Text = "posizione";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
-            this.ClientSize = new System.Drawing.Size(658, 482);
+            this.ClientSize = new System.Drawing.Size(666, 482);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.txt_saldo);
+            this.Controls.Add(this.btn_cambia3);
+            this.Controls.Add(this.txt_posizione3);
+            this.Controls.Add(this.txt_numero);
+            this.Controls.Add(this.btn_cambia2);
+            this.Controls.Add(this.txt_posizione2);
+            this.Controls.Add(this.txt_nome);
+            this.Controls.Add(this.btn_cambia1);
+            this.Controls.Add(this.txt_posizione1);
             this.Controls.Add(this.lbl_11);
             this.Controls.Add(this.btn_6);
             this.Controls.Add(this.lbl_10);
-            this.Controls.Add(this.lbl_9);
             this.Controls.Add(this.btn_5);
             this.Controls.Add(this.btn_4);
             this.Controls.Add(this.lbl_8);
@@ -350,10 +506,24 @@
         private System.Windows.Forms.Button btn_4;
         private System.Windows.Forms.Label lbl_8;
         private System.Windows.Forms.Button btn_5;
-        private System.Windows.Forms.Label lbl_9;
         private System.Windows.Forms.Label lbl_10;
         private System.Windows.Forms.Button btn_6;
         private System.Windows.Forms.Label lbl_11;
+        private System.Windows.Forms.TextBox txt_posizione1;
+        private System.Windows.Forms.Button btn_cambia1;
+        private System.Windows.Forms.TextBox txt_nome;
+        private System.Windows.Forms.TextBox txt_numero;
+        private System.Windows.Forms.Button btn_cambia2;
+        private System.Windows.Forms.TextBox txt_posizione2;
+        private System.Windows.Forms.TextBox txt_saldo;
+        private System.Windows.Forms.Button btn_cambia3;
+        private System.Windows.Forms.TextBox txt_posizione3;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
     }
 }
 
