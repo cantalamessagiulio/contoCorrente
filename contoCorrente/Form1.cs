@@ -15,11 +15,46 @@ namespace contoCorrente
         public Form1()
         {
             InitializeComponent();
+
+            
+
+            for (int i = 0; i < conti.Length; i++)
+            {
+                
+                c.nome = "A"+i;
+                c.numero = i.ToString();
+                c.saldo = rnd.Next(-10, 10);
+
+                conti[i] = c;
+            }
         }
-        string[] nome = new string[] { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-        string[] numero = new string[] { "11264", "99780", "00322", "03419", "34562", "09887", "02341" };
-        int[] saldo = new int[] { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+        conto c = new conto();
+        Random rnd = new Random();
+
+        conto[] conti = new conto[7];
+         public  struct conto
+         {
+            public string nome;
+            public string numero;
+            public int saldo;
+         }
+         
+           
+
         bool trovato = false;
+        private void btn_6_Click(object sender, EventArgs e)
+        {
+
+            lst_nome.Items.Clear();
+            lst_numero.Items.Clear();
+            lst_saldo.Items.Clear();
+            for (int i = 0; i < 7; i++)
+            {
+                lst_nome.Items.Add(c.nome[i]);
+                lst_numero.Items.Add(c.numero[i]);
+                lst_saldo.Items.Add(c.saldo[i]);
+            }
+        }
         private void btn_1_Click(object sender, EventArgs e)
         {
             
@@ -76,7 +111,7 @@ namespace contoCorrente
             {
                 if (0 > saldo[i] )
                 {
-                    lbl_7.Text = lbl_7.Text + ", " + nome[i];
+                    lbl_7.Text = lbl_7.Text  +  nome[i] + ", ";
                 }
             }
         }
@@ -113,18 +148,7 @@ namespace contoCorrente
             lbl_10.Text = Convert.ToString(media);
         }
 
-        private void btn_6_Click(object sender, EventArgs e)
-        {
-            lst_nome.Items.Clear();
-            lst_numero.Items.Clear();
-            lst_saldo.Items.Clear();
-            for (int i = 0; i < 7; i++)
-            {
-                lst_nome.Items.Add(nome[i]);
-                lst_numero.Items.Add(numero[i]);
-                lst_saldo.Items.Add(saldo[i]);
-            }
-        }
+        
 
         private void btn_cambia2_Click(object sender, EventArgs e)
         {
