@@ -72,7 +72,7 @@
             this.lbl_5.AutoSize = true;
             this.lbl_5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_5.Location = new System.Drawing.Point(223, 321);
+            this.lbl_5.Location = new System.Drawing.Point(220, 324);
             this.lbl_5.Name = "lbl_5";
             this.lbl_5.Size = new System.Drawing.Size(41, 16);
             this.lbl_5.TabIndex = 27;
@@ -83,7 +83,7 @@
             this.lbl_6.AutoSize = true;
             this.lbl_6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_6.Location = new System.Drawing.Point(223, 292);
+            this.lbl_6.Location = new System.Drawing.Point(220, 300);
             this.lbl_6.Name = "lbl_6";
             this.lbl_6.Size = new System.Drawing.Size(52, 16);
             this.lbl_6.TabIndex = 26;
@@ -213,7 +213,7 @@
             this.lbl_7.AutoSize = true;
             this.lbl_7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_7.Location = new System.Drawing.Point(438, 299);
+            this.lbl_7.Location = new System.Drawing.Point(438, 300);
             this.lbl_7.Name = "lbl_7";
             this.lbl_7.Size = new System.Drawing.Size(41, 16);
             this.lbl_7.TabIndex = 28;
@@ -258,9 +258,9 @@
             // 
             this.btn_5.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.btn_5.Location = new System.Drawing.Point(696, 275);
+            this.btn_5.Location = new System.Drawing.Point(701, 272);
             this.btn_5.Name = "btn_5";
-            this.btn_5.Size = new System.Drawing.Size(75, 23);
+            this.btn_5.Size = new System.Drawing.Size(75, 25);
             this.btn_5.TabIndex = 32;
             this.btn_5.Text = "media saldi";
             this.btn_5.UseVisualStyleBackColor = true;
@@ -271,7 +271,7 @@
             this.lbl_10.AutoSize = true;
             this.lbl_10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_10.Location = new System.Drawing.Point(693, 301);
+            this.lbl_10.Location = new System.Drawing.Point(698, 300);
             this.lbl_10.Name = "lbl_10";
             this.lbl_10.Size = new System.Drawing.Size(45, 16);
             this.lbl_10.TabIndex = 34;
@@ -292,11 +292,11 @@
             // lbl_11
             // 
             this.lbl_11.AutoSize = true;
-            this.lbl_11.Font = new System.Drawing.Font("Microsoft YaHei UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_11.Font = new System.Drawing.Font("Microsoft YaHei UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.lbl_11.Location = new System.Drawing.Point(585, 178);
+            this.lbl_11.Location = new System.Drawing.Point(560, 190);
             this.lbl_11.Name = "lbl_11";
-            this.lbl_11.Size = new System.Drawing.Size(186, 26);
+            this.lbl_11.Size = new System.Drawing.Size(233, 31);
             this.lbl_11.TabIndex = 36;
             this.lbl_11.Text = "CONTI CORRENTE";
             // 
@@ -338,7 +338,7 @@
             // btn_cambia2
             // 
             this.btn_cambia2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.btn_cambia2.Location = new System.Drawing.Point(255, 150);
+            this.btn_cambia2.Location = new System.Drawing.Point(248, 150);
             this.btn_cambia2.Name = "btn_cambia2";
             this.btn_cambia2.Size = new System.Drawing.Size(75, 23);
             this.btn_cambia2.TabIndex = 41;
